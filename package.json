@@ -1,0 +1,23 @@
+{
+  "name": "saas-e2e-automation",
+  "version": "1.0.0",
+  "description": "Production-ready E2E UI &amp; API test automation suite built with TypeScript, Playwright, Page Object Model (POM), and GitHub Actions CI.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RicoLViviers/saas-e2e-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RicoLViviers/saas-e2e-automation/issues"
+  },
+  "homepage": "https://github.com/RicoLViviers/saas-e2e-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
